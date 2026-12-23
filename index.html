@@ -89,12 +89,32 @@
           text-align: center;
         ">To The Labs is a small creative studio from Lampung, Indonesia. Founded in December 2026. By <a style="font-weight: 600; color: #444; text-decoration: none;" href="https://fahyurras.github.io/fahyurras" target="_blank" rel="noopener noreferrer" aria-label="FYR's Official Site">Fahreza Yurian Rastafara</a>. Branch of <a style="font-weight: 600; color: #444; text-decoration: none;" href="https://whereisthestudio.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Where Is The Studio Official Site">Where Is The Studio</a>.</p>
       </section>
+      
+      <!-- Product -->
+      <section class="content-card" id="product">
+        <h3 style="
+          font-size: 1.4rem; font-weight: 600;
+          color: #444;
+          border-bottom: 1.5px solid #bbb;
+          text-shadow: 0 0 10px #555;
+        ">Product</h3>
+        
+        <span style="font-size: 1.1rem; font-weight: 400; color: #333;">There isn't any yet.</span>
+      </section>
+      
+      <!-- Contact -->
+      <section class="content-card" id="contact">
+        <a style="font-size: 1.05rem; font-weight: 400; color: #222;" href="#home">Back to Top</a>
+        
+        <p class="copyright-text" style="font-size: 1.1rem; font-weight: 400; color: #444;"></p>
+      </section>
     </main>
     
     <script>
       // Run All
       "use strict"; document.addEventListener('DOMContentLoaded', () => {
-        
+        // 1. Copyright Text
+        document.querySelector('.copyright-text').innerText = `© ${new Date().getFullYear()} To The Labs`;
       });
     </script>
   </body>
